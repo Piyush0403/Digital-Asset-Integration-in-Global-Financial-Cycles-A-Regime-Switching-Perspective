@@ -1,5 +1,4 @@
-# Digital-Asset-Integration-in-Global-Financial-Cycles-A-Regime-Switching-Perspective
-### A Regime-Switching Perspective
+# Digital Asset Integration in Global Financial Cycles: A Machine Learning Approach to Regime-Switching.
 
 This repository contains the code, data workflow, and analysis for the project **“Digital Asset Integration in Global Financial Cycles”**, which examines how cryptocurrencies interact with traditional financial assets across different market regimes using machine-learning and econometric techniques.
 
